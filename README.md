@@ -1,2 +1,2 @@
-# IdleMiningIndustrialistWebiste.github.io
+# IdleMiningIndustrialistWebsite.github.io
 Website for Admob
